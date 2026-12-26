@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 日志与临时文件
+*.log
+temp_audio.wav
+samples/_mic_test.wav
+samples/_flow_voice.wav
+
+# 模型与二进制（体积大，不提交）
+models/
+llama.cpp-bin-*/
+*.gguf
+
+# 调试输出与草稿
+agent_runs/
+draft_*/
+screenshots/.DS_Store
+
+# 系统文件
+.DS_Store

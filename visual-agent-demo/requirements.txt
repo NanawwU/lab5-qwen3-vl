@@ -1,0 +1,17 @@
+# Web 框架
+flask>=3.0
+flask-cors>=4.0
+
+# 图片处理
+Pillow>=10.0
+
+# 语音识别（基于 Whisper，依赖系统 ffmpeg）
+openai-whisper
+
+# 大模型推理走 llama-server 的 HTTP 接口，无需 Python 客户端
+requests>=2.31
+
+# 工具类
+python-dotenv>=1.0
+psutil>=5.9
+pyaudio>=0.2.14
